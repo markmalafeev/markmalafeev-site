@@ -1,0 +1,132 @@
+.whisky-hero{
+    display:flex;
+    align-items:center;
+    min-height:760px;
+    padding:110px 0 90px;
+    border-bottom:1px solid #ececec;
+    background:
+        radial-gradient(
+            circle at 78% 40%,
+            rgba(184,143,56,.14),
+            transparent 34%
+        ),
+        linear-gradient(
+            180deg,
+            #fff 0%,
+            #fafafa 100%
+        );
+}
+
+.whisky-hero .container{
+    width:calc(100% - 64px);
+    max-width:1280px;
+    margin:0 auto;
+}
+
+.whisky-hero-content{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    align-items:center;
+    gap:60px;
+}
+
+.whisky-hero-text{
+    display:flex;
+    flex-direction:column;
+}
+
+.whisky-hero h1{
+    margin:0;
+    font-size:clamp(68px,8vw,118px);
+    font-weight:700;
+    line-height:.88;
+    letter-spacing:-.075em;
+}
+
+.whisky-hero .gin-label{
+    color:#b88f38;
+}
+
+.whisky-hero-image{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:560px;
+}
+
+.whisky-base{
+    width:340px;
+    height:auto;
+    filter:drop-shadow(0 28px 55px rgba(0,0,0,.18));
+}
+
+.whisky-single{
+    position:absolute;
+    right:0;
+    bottom:18px;
+    width:210px;
+    height:auto;
+    filter:drop-shadow(0 24px 45px rgba(0,0,0,.16));
+}
+
+.whisky-main{
+    width:280px;
+    height:auto;
+    filter:drop-shadow(0 28px 55px rgba(0,0,0,.18));
+}
+
+@media (max-width:1000px){
+
+    .whisky-hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .whisky-hero-text{
+        align-items:center;
+    }
+
+    .whisky-hero-image{
+        min-height:420px;
+        margin-top:20px;
+    }
+
+    .whisky-base{
+        width:280px;
+    }
+
+    .whisky-single{
+        width:170px;
+        right:50%;
+        transform:translateX(120px);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .whisky-hero{
+        padding:92px 0 64px;
+    }
+
+    .whisky-hero h1{
+        font-size:50px;
+        line-height:.92;
+        text-align:center;
+    }
+
+    .whisky-hero-image{
+        min-height:330px;
+    }
+
+    .whisky-base{
+        width:220px;
+    }
+
+    .whisky-single{
+        width:135px;
+        transform:translateX(90px);
+    }
+
+}

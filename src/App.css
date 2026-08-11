@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+
+    background:#fff;
+
+    color:#111;
+
+    -webkit-font-smoothing:antialiased;
+
+}
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+button{
+
+    font:inherit;
+
+}
+
+.container{
+
+    width:min(1240px,calc(100% - 96px));
+
+    margin:auto;
+
+}
+
+@media(max-width:900px){
+
+.container{
+
+width:calc(100% - 40px);
+
+}
+
+}

@@ -1,0 +1,105 @@
+.soju-hero{
+    display:flex;
+    align-items:center;
+    min-height:760px;
+    padding:110px 0 90px;
+    border-bottom:1px solid #ececec;
+    background:
+        radial-gradient(
+            circle at 78% 40%,
+            rgba(87,163,97,.16),
+            transparent 36%
+        ),
+        linear-gradient(
+            180deg,
+            #fff 0%,
+            #fafafa 100%
+        );
+}
+
+.soju-hero .container{
+    width:calc(100% - 64px);
+    max-width:1280px;
+    margin:0 auto;
+}
+
+.soju-hero-content{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    align-items:center;
+    gap:60px;
+}
+
+.soju-hero-text{
+    display:flex;
+    flex-direction:column;
+}
+
+.soju-hero h1{
+    margin:0;
+    font-size:clamp(68px,8vw,118px);
+    font-weight:700;
+    line-height:.88;
+    letter-spacing:-.075em;
+}
+
+.soju-hero .gin-label{
+    color:#5d9b63;
+}
+
+.soju-hero-image{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:560px;
+}
+
+.soju-main{
+    width:min(250px,100%);
+    height:auto;
+    filter:drop-shadow(0 28px 55px rgba(0,0,0,.18));
+}
+
+@media (max-width:1000px){
+
+    .soju-hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .soju-hero-text{
+        align-items:center;
+    }
+
+    .soju-hero-image{
+        min-height:420px;
+        margin-top:20px;
+    }
+
+    .soju-main{
+        width:min(520px,90vw);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .soju-hero{
+        padding:92px 0 64px;
+    }
+
+    .soju-hero h1{
+        font-size:50px;
+        line-height:.92;
+        text-align:center;
+    }
+
+    .soju-hero-image{
+        min-height:320px;
+    }
+
+    .soju-main{
+        width:min(360px,92vw);
+    }
+
+}

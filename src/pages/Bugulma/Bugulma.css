@@ -1,0 +1,27 @@
+.bugulma-page{
+    min-height:100vh;
+    background:#fff;
+    color:#111;
+}
+
+.bugulma-page .container{
+    width:calc(100% - 64px);
+    max-width:1280px;
+    margin:0 auto;
+}
+
+@media(max-width:900px){
+
+    .bugulma-page .container{
+        width:calc(100% - 40px);
+    }
+
+}
+
+@media(max-width:600px){
+
+    .bugulma-page .container{
+        width:calc(100% - 28px);
+    }
+
+}

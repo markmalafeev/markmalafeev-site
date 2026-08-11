@@ -1,0 +1,591 @@
+.gin-section{
+    padding:80px 0;
+}
+
+.container.narrow{
+    max-width:900px;
+}
+
+.section-number{
+    display:block;
+    margin-bottom:20px;
+    color:#999;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.22em;
+    text-align:center;
+    text-transform:uppercase;
+}
+
+.gin-section h2{
+    margin:0 0 28px;
+    font-size:clamp(44px,5vw,72px);
+    line-height:1;
+    letter-spacing:-.045em;
+}
+
+.section-intro{
+    max-width:820px;
+    margin:0 auto 60px;
+    color:#666;
+    font-size:20px;
+    line-height:1.75;
+    text-align:center;
+}
+
+.gin-section-header{
+    max-width:900px;
+    margin:0 auto 60px;
+    text-align:center;
+}
+
+.gin-section-header span{
+    display:inline-block;
+    margin-bottom:16px;
+    color:#8a8a8a;
+    font-size:14px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+}
+
+.gin-section-header h2{
+    margin:0 0 26px;
+    text-align:center;
+}
+
+.gin-section-header p{
+    max-width:820px;
+    margin:0 auto 18px;
+    color:#666;
+    font-size:20px;
+    line-height:1.75;
+    text-align:center;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:24px;
+    margin-top:56px;
+}
+
+.about-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-height:220px;
+    padding:34px;
+    border:1px solid #e5e5e5;
+    border-radius:28px;
+    background:#fafafa;
+    text-align:center;
+}
+
+.about-card-label{
+    display:block;
+    margin-bottom:18px;
+    color:#8d8d8d;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+}
+
+.about-card-value{
+    display:block;
+    margin-bottom:18px;
+    font-size:52px;
+    line-height:1;
+    letter-spacing:-.05em;
+}
+
+.about-card-title{
+    display:block;
+    margin-bottom:18px;
+    font-size:34px;
+    line-height:1.05;
+    letter-spacing:-.035em;
+}
+
+.about-card h3{
+    margin:0 0 16px;
+    font-size:26px;
+    letter-spacing:-.025em;
+}
+
+.about-card p{
+    margin:0;
+    color:#666;
+    font-size:17px;
+    line-height:1.65;
+}
+
+.role-block{
+    margin-top:72px;
+    padding:48px;
+    border-radius:32px;
+    background:#111;
+    color:#fff;
+    text-align:center;
+}
+
+.role-label{
+    display:block;
+    margin-bottom:20px;
+    color:#aaa;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.2em;
+}
+
+.role-block h3{
+    max-width:780px;
+    margin:0 auto 38px;
+    font-size:clamp(34px,4vw,54px);
+    line-height:1.05;
+    letter-spacing:-.04em;
+}
+
+.role-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px;
+}
+
+.role-item{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:92px;
+    padding:22px 24px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    color:#ddd;
+    font-size:17px;
+    line-height:1.55;
+}
+
+.bottle-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    justify-content:center;
+    gap:24px;
+    width:100%;
+    margin:64px auto 0;
+}
+
+.bottle-grid:has(.bottle-card:nth-child(3):last-child){
+    grid-template-columns:repeat(3,minmax(0,280px));
+}
+
+.bottle-grid:has(.bottle-card:nth-child(2):last-child){
+    grid-template-columns:repeat(2,minmax(0,280px));
+}
+
+.bottle-card{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-width:0;
+    width:100%;
+    padding:28px 18px 30px;
+    overflow:hidden;
+    border:1px solid #e7e7e7;
+    border-radius:28px;
+    background:#fff;
+    text-align:center;
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.bottle-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 24px 60px rgba(0,0,0,.09);
+}
+
+.bottle-card img{
+    display:block;
+    width:100%;
+    height:500px;
+    margin:0 auto;
+    object-fit:contain;
+    object-position:center;
+    transition:transform .35s ease;
+}
+
+.bottle-card:hover img{
+    transform:scale(1.035);
+}
+
+.bottle-card h3{
+    margin:22px 0 10px;
+    font-size:23px;
+    line-height:1.1;
+    letter-spacing:-.025em;
+}
+
+.bottle-card p{
+    margin:0;
+    color:#777;
+    font-size:16px;
+    line-height:1.55;
+}
+
+.endless-image{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    max-width:900px;
+    min-height:600px;
+    margin:56px auto 0;
+    padding:30px;
+    overflow:hidden;
+    border:1px solid #e7e7e7;
+    border-radius:28px;
+    background:#fff;
+}
+
+.endless-image img{
+    display:block;
+    width:min(760px,100%);
+    max-height:680px;
+    margin:0 auto;
+    object-fit:contain;
+    object-position:center;
+    filter:drop-shadow(0 22px 30px rgba(0,0,0,.12));
+}
+
+.gin-grid.one{
+    display:grid;
+    grid-template-columns:1fr;
+}
+
+.gin-card.large{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+    border:1px solid #e7e7e7;
+    border-radius:32px;
+    background:#fff;
+}
+
+.gin-card.large img{
+    width:min(720px,100%);
+    max-height:760px;
+    object-fit:contain;
+}
+
+.results-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:24px;
+    margin-top:56px;
+}
+
+.result-card{
+    padding:38px;
+    border:1px solid #e4e4e4;
+    border-radius:28px;
+    background:#fafafa;
+    text-align:center;
+}
+
+.result-value{
+    margin-bottom:16px;
+    font-size:64px;
+    font-weight:700;
+    line-height:1;
+    letter-spacing:-.055em;
+}
+
+.result-title{
+    margin-bottom:14px;
+    font-size:23px;
+    font-weight:600;
+    line-height:1.15;
+}
+
+.result-card p{
+    margin:0;
+    color:#777;
+    font-size:16px;
+    line-height:1.55;
+}
+
+.results-list{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px;
+    margin-top:42px;
+}
+
+.results-list div{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:82px;
+    padding:24px 26px;
+    border:1px solid #e8e8e8;
+    border-radius:20px;
+    background:#fff;
+    font-size:17px;
+    line-height:1.55;
+    text-align:center;
+}
+
+.gin-marketing-section{
+    padding-bottom:140px;
+}
+
+.marketing-image-wrap{
+    overflow:hidden;
+    border-radius:28px;
+    background:#fff;
+    box-shadow:0 24px 65px rgba(0,0,0,.1);
+}
+
+.marketing-image{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+/* ===========================
+   FULL WIDTH IMAGE
+=========================== */
+
+.fullwidth-image{
+    width:100%;
+    margin:56px auto 0;
+    overflow:hidden;
+    border-radius:28px;
+    border:1px solid #e7e7e7;
+    background:#fff;
+    box-shadow:0 24px 65px rgba(0,0,0,.08);
+}
+
+.fullwidth-image img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.marketing-summary{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:24px;
+    margin-top:36px;
+}
+
+.marketing-summary-card{
+    padding:30px;
+    border:1px solid #e5e5e5;
+    border-radius:24px;
+    background:#fafafa;
+    text-align:center;
+}
+
+.marketing-summary-card span{
+    display:block;
+    margin-bottom:16px;
+    color:#888;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.18em;
+}
+
+.marketing-summary-card h3{
+    margin:0 0 14px;
+    font-size:25px;
+    line-height:1.15;
+    letter-spacing:-.025em;
+}
+
+.marketing-summary-card p{
+    margin:0;
+    color:#666;
+    font-size:16px;
+    line-height:1.6;
+}
+
+.gin-project-footer{
+    display:flex;
+    justify-content:center;
+    margin-top:72px;
+}
+
+.gin-project-back{
+    display:inline-flex;
+    padding:17px 28px;
+    border:1px solid #d9d9d9;
+    border-radius:999px;
+    color:#111;
+    text-decoration:none;
+    transition:
+        background .25s ease,
+        color .25s ease,
+        transform .25s ease;
+}
+
+.gin-project-back:hover{
+    background:#111;
+    color:#fff;
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   MERCH & ASIAN EXTRA
+=========================== */
+
+.merch-image-wrap{
+    width:100%;
+    margin:48px auto 0;
+    overflow:hidden;
+    border-radius:24px;
+    border:1px solid #e7e7e7;
+    background:#fff;
+    box-shadow:0 18px 40px rgba(0,0,0,.06);
+}
+
+.merch-image{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.asian-extra-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:24px;
+    margin:48px 0;
+}
+
+.asian-manga-wrap,
+.asian-qr-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid #e7e7e7;
+    border-radius:24px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.asian-manga-image{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.asian-qr-wrap{
+    padding:28px;
+}
+
+.asian-qr-image{
+    width:100%;
+    max-width:260px;
+    height:auto;
+}
+
+@media(max-width:1100px){
+
+    .bottle-grid{
+        grid-template-columns:repeat(2,minmax(0,280px));
+    }
+
+    .results-grid,
+    .marketing-summary{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:760px){
+
+    .asian-extra-grid{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    .merch-image-wrap{
+        margin-top:36px;
+    }
+
+    .gin-section{
+        padding:82px 0;
+    }
+
+    .gin-section-header{
+        margin-bottom:46px;
+    }
+
+    .gin-section-header p,
+    .section-intro{
+        font-size:18px;
+    }
+
+    .about-grid,
+    .role-grid,
+    .results-list{
+        grid-template-columns:1fr;
+    }
+
+    .role-block{
+        padding:32px 24px;
+    }
+
+    .bottle-grid,
+    .bottle-grid:has(.bottle-card:nth-child(3):last-child),
+    .bottle-grid:has(.bottle-card:nth-child(2):last-child){
+        grid-template-columns:minmax(0,360px);
+    }
+
+    .bottle-card img{
+        height:440px;
+    }
+
+    .endless-image{
+        min-height:440px;
+        padding:20px;
+        border-radius:24px;
+    }
+
+    .gin-card.large{
+        padding:24px;
+    }
+
+    .marketing-image-wrap{
+        border-radius:20px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .about-card,
+    .result-card,
+    .marketing-summary-card{
+        padding:26px 22px;
+    }
+
+    .bottle-card{
+        padding:24px 18px 26px;
+    }
+
+    .bottle-card img{
+        height:390px;
+    }
+
+    .result-value{
+        font-size:52px;
+    }
+
+    .endless-image{
+        min-height:360px;
+    }
+
+}
